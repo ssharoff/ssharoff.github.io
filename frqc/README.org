@@ -37,7 +37,7 @@ propel them into the core lexicon.
 
 No corpus is immune to whelks. For example, the frequency of /Texas/
 in the LDC Gigaword corpus is greater than that of such common words
-as /long/ or /car/. In the Wikipedia dump, which was used to train BERT, /pomeranian/ is more frequent than /hypothetical/ or /centrally/.
+as /long/ or /car/. In the Wikipedia dump, which was used to train BERT, /pomeranian/ is more frequent than /bathing, fools/ or /kisses/.
 
 Robust lists for a number of languages and corpora are listed in the
 [[#frequency-lists][Frequency lists]] section below.
@@ -169,6 +169,8 @@ For information about the log-likelihood score in keyword detection see
   :PROPERTIES:
   :CUSTOM_ID: frequency-lists
   :END:
+
+The words in the lists are ordered by the robust frequency (column 3 in =clean2= lists and column 10 in =clean1= lists).
 ** English
    :PROPERTIES:
    :CUSTOM_ID: english
@@ -196,7 +198,7 @@ Lists of *lemmas* with POS codes:
 5. [[./ru/ru-maximus.xz.lpos-clean2-biwt.num.xz][Aranea Maximus.]] A large Aranea Web crawl for Russian, see [[https://link.springer.com/article/10.1007/s10579-020-09487-4][the paper]] describing its properties.
 6. [[./ru/ccnet-ru-3-100-clean2-biwt.tsv.xz][CCNet-Russian]]. The Russian part of the Common Crawl cleaned for XLM-R, see [[https://aclanthology.org/2020.lrec-1.494/][their paper.]]
 
-The POS codes in the Russian National Corpus have not been unified with the remaining corpora. For example, *_s* is the code for nouns in the RNC while it is *_n* in other corpora.
+The POS codes have not been unified. For example, *_s* is the code for nouns in the RNC, *_nn* in Aranea, while it is *_n* in other corpora processed with my [[../mocky/][TnT tool]].
 
 ** Wikipedia lists
    :PROPERTIES:
@@ -220,3 +222,4 @@ BERT BPE lexicon.
 
 # openwebtext-robust-R.tsv.xz
 
+The frequency lists are available under a permissive [[https://creativecommons.org/licenses/by-sa/4.0/deed.en][CC BY-SA license]].
